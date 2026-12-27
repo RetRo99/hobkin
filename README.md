@@ -8,7 +8,7 @@ To install it, open **Settings > Apps > App store** in Home Assistant, add this 
 
 The optional integration in `custom_components/hobkin` lets paired phones talk to it away from home; [the guide](hobkin/DOCS.md#away-from-home) says how.
 
-**Early version.** So far it has run in one home. The Android app is on its way to Google Play; it will be linked here. Its [privacy policy](PRIVACY.md).
+**Early version.** So far it has run in one home. Get the Android app on [Google Play](https://play.google.com/store/apps/details?id=si.retar.hobkin). Its [privacy policy](PRIVACY.md).
 
 You need your own Gemini API key, and Google charges for its use.
 
