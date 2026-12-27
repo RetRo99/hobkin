@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hobkin buitenshuis",
+        "description": "Gekoppelde telefoons bereiken Hobkin via de externe toegang van je Home Assistant. Zonder externe toegang via https verandert er niets. Nieuwe telefoons koppel je nog steeds alleen thuis.",
+        "data": {
+          "address": "Adres van Hobkin"
+        },
+        "data_description": {
+          "address": "Laat dit zo, tenzij Hobkin op een ander apparaat of een andere poort draait."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Hobkin antwoordt daar niet. Is hij gestart?"
+    }
+  }
+}

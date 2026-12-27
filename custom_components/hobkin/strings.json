@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hobkin away from home",
+        "description": "Paired phones will reach the Hobkin add-on through Home Assistant's own remote access. Without remote access over https nothing changes. New phones can still be paired only at home.",
+        "data": {
+          "address": "Add-on address"
+        },
+        "data_description": {
+          "address": "Keep it as it is, unless the add-on runs on another machine or port."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "The Hobkin add-on does not answer there. Is it started?"
+    }
+  }
+}

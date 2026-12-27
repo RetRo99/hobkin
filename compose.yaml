@@ -1,0 +1,17 @@
+# For Home Assistant Container, which has no app store. See hobkin/DOCS.md. Put the two secrets in a file named .env next to this one:
+#   HA_TOKEN=...
+#   GEMINI_API_KEY=...
+services:
+  hobkin:
+    build: ./hobkin
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./data:/data
+    environment:
+      HA_URL: http://127.0.0.1:8123
+      HA_TOKEN: ${HA_TOKEN:?}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:?}
+      VOICE: Aoede
+      DAILY_MINUTES: 60
+      WEB_SEARCH: "false"

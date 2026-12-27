@@ -1,0 +1,16 @@
+configuration:
+  gemini_api_key:
+    name: "Gemini API-sleutel"
+    description: "Maak je in Google AI Studio. Hij blijft in deze Home Assistant en komt nooit op je telefoon."
+  voice:
+    name: "Stem"
+    description: "Naam van een Gemini-stem, bijvoorbeeld Aoede, Puck of Kore."
+  web_search:
+    name: "Zoeken op internet"
+    description: "Antwoorden mogen Google Zoeken gebruiken. Gesprekken mislukken als je Gemini-abonnement dit niet bevat."
+  daily_minutes:
+    name: "Daglimiet"
+    description: "Gespreksminuten per dag, tegen onverwachte kosten."
+  model:
+    name: "Model"
+    description: "Wijzig dit alleen als Google het standaardmodel stopt."

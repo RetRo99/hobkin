@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hobkin hors de la maison",
+        "description": "Les téléphones associés joindront Hobkin par l’accès à distance de ton Home Assistant. Sans accès à distance en https, rien ne change. Un nouveau téléphone ne peut toujours être associé qu’à la maison.",
+        "data": {
+          "address": "Adresse de Hobkin"
+        },
+        "data_description": {
+          "address": "Laisse-la telle quelle, sauf si Hobkin tourne sur une autre machine ou un autre port."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Hobkin ne répond pas à cette adresse. Est-il démarré ?"
+    }
+  }
+}

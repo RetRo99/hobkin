@@ -1,0 +1,7 @@
+google-genai>=3.0,<4
+websockets>=13,<16
+aiohttp>=3.9,<4
+tzdata
+numpy>=1.26,<3
+sherpa-onnx>=1.12,<3
+faster-whisper>=1.2,<2

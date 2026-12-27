@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hobkin poza domem",
+        "description": "Sparowane telefony połączą się z Hobkinem przez zdalny dostęp Twojego Home Assistant. Bez zdalnego dostępu przez https nic się nie zmieni. Nowe telefony nadal można sparować tylko w domu.",
+        "data": {
+          "address": "Adres Hobkina"
+        },
+        "data_description": {
+          "address": "Zostaw bez zmian, chyba że Hobkin działa na innym urządzeniu lub porcie."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Hobkin tam nie odpowiada. Czy jest uruchomiony?"
+    }
+  }
+}

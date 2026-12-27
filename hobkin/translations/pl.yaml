@@ -1,0 +1,16 @@
+configuration:
+  gemini_api_key:
+    name: "Klucz API Gemini"
+    description: "Utworzysz go w Google AI Studio. Zostaje w tym Home Assistant i nigdy nie trafia na telefon."
+  voice:
+    name: "Głos"
+    description: "Nazwa jednego z głosów Gemini, na przykład Aoede, Puck lub Kore."
+  web_search:
+    name: "Wyszukiwanie w sieci"
+    description: "Odpowiedzi mogą korzystać z wyszukiwarki Google. Rozmowy nie zadziałają, jeśli Twój plan Gemini tego nie obejmuje."
+  daily_minutes:
+    name: "Limit dzienny"
+    description: "Minuty rozmów na dzień, żeby koszty nie zaskoczyły."
+  model:
+    name: "Model"
+    description: "Zmień tylko wtedy, gdy Google wycofa domyślny."

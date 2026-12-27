@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hobkin fora de casa",
+        "description": "Os celulares pareados chegam ao Hobkin pelo acesso remoto do seu Home Assistant. Sem acesso remoto por https, nada muda. Celulares novos só podem ser pareados em casa.",
+        "data": {
+          "address": "Endereço do Hobkin"
+        },
+        "data_description": {
+          "address": "Deixe como está, a não ser que o Hobkin rode em outra máquina ou porta."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "O Hobkin não responde nesse endereço. Ele foi iniciado?"
+    }
+  }
+}

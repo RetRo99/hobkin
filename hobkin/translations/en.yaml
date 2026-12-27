@@ -1,0 +1,46 @@
+configuration:
+  gemini_api_key:
+    name: Gemini API key
+    description: Made in Google AI Studio. It stays on this Home Assistant and never reaches your phone.
+  voice:
+    name: Voice
+    description: One of Gemini's voice names, for example Aoede, Puck or Kore.
+  web_search:
+    name: Web search
+    description: Lets answers use Google Search. Conversations fail if your Gemini plan does not include it.
+  daily_minutes:
+    name: Daily limit
+    description: Minutes of conversation per day, to protect you from surprise costs.
+  model:
+    name: Model
+    description: Only change this if Google retires the default.
+  house_rules:
+    name: "House rules"
+    description: "What he should know about your home, in plain words. Goes to Gemini with every talk."
+  vocabulary:
+    name: "Words"
+    description: "Names and words he should recognise, with commas."
+  extra_info:
+    name: "More about the home"
+    description: "A Home Assistant template. Its lines are added to what he sees of your home."
+  scripts:
+    name: "Scripts as tools"
+    description: "One script in each line, for example script.clean_rooms. He calls it with its own fields. Add slow if it takes long. Listed scripts run without a button, unless they open something or carry the label Ask first."
+  languages:
+    name: "Languages"
+    description: "What is spoken at home, as codes with commas, for example sl, en. Helps the speaker."
+  speaker_token:
+    name: "Speaker password"
+    description: "Only for a Voice PE speaker: the same password as in its own software. Empty means no speaker."
+  ring_for:
+    name: "Timers that ring"
+    description: "How the names of your Home Assistant timers begin that should ring on the speaker, for example timer.kitchen_."
+  pause_player:
+    name: "Pause while talking"
+    description: "The television or player that pauses while somebody talks with the speaker, for example media_player.tv."
+  keep_recordings:
+    name: "Keep recordings"
+    description: "How many talks through the speaker are kept as sound files in the share folder. 0 keeps none."
+  speaker_address:
+    name: "Speaker address"
+    description: "Instead of a password: the speaker's own network address, for example 10.0.0.20. Give it a fixed address in your router."

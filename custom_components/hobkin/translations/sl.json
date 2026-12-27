@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hobkin zunaj doma",
+        "description": "Povezani telefoni bodo dosegli dodatek Hobkin prek oddaljenega dostopa Home Assistanta. Brez dostopa prek https se nič ne spremeni. Nov telefon lahko še vedno povežeš samo doma.",
+        "data": {
+          "address": "Naslov dodatka"
+        },
+        "data_description": {
+          "address": "Pusti, kot je, razen če dodatek teče na drugem računalniku ali vratih."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Dodatek Hobkin se tam ne oglasi. Je zagnan?"
+    }
+  }
+}

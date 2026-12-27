@@ -1,0 +1,39 @@
+name: Hobkin
+version: "1.2.5"
+slug: hobkin
+description: Talk to your home from your phone, with a live Gemini voice.
+arch:
+  - amd64
+  - aarch64
+startup: application
+homeassistant_api: true
+ports:
+  8765/tcp: 8765
+ports_description:
+  8765/tcp: The Hobkin phone app connects here
+options:
+  gemini_api_key: ""
+  voice: Aoede
+  web_search: false
+  daily_minutes: 60
+schema:
+  gemini_api_key: password
+  voice: str
+  web_search: bool
+  daily_minutes: int(1,1440)
+  model: str?
+  house_rules: str?
+  vocabulary: str?
+  extra_info: str?
+  scripts: str?
+  languages: str?
+  speaker_token: password?
+  speaker_address: str?
+  ring_for: str?
+  pause_player: str?
+  keep_recordings: int(0,10000)?
+map:
+  - type: share
+    read_only: false
+backup_exclude:
+  - models/**

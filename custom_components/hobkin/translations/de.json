@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hobkin unterwegs",
+        "description": "Gekoppelte Handys erreichen Hobkin über den Fernzugriff deines Home Assistant. Ohne Fernzugriff über https ändert sich nichts. Neue Handys lassen sich weiterhin nur zu Hause koppeln.",
+        "data": {
+          "address": "Adresse von Hobkin"
+        },
+        "data_description": {
+          "address": "Lass sie, wie sie ist, außer Hobkin läuft auf einem anderen Gerät oder Port."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Hobkin antwortet dort nicht. Ist er gestartet?"
+    }
+  }
+}

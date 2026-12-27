@@ -1,0 +1,46 @@
+configuration:
+  gemini_api_key:
+    name: "Ključ Gemini API"
+    description: "Narediš ga v Google AI Studiu. Ostane v tem Home Assistantu in nikoli ne pride na telefon."
+  voice:
+    name: "Glas"
+    description: "Ime enega od glasov Gemini, na primer Aoede, Puck ali Kore."
+  web_search:
+    name: "Iskanje po spletu"
+    description: "Odgovori lahko uporabijo Google Iskanje. Če ga tvoj paket Gemini ne vključuje, pogovori ne bodo delovali."
+  daily_minutes:
+    name: "Dnevna omejitev"
+    description: "Minute pogovora na dan, da te stroški ne presenetijo."
+  model:
+    name: "Model"
+    description: "Spremeni samo, če Google ukine privzetega."
+  house_rules:
+    name: "Hišna pravila"
+    description: "Kaj naj ve o vašem domu, s preprostimi besedami. Pošlje se Gemini ob vsakem pogovoru."
+  vocabulary:
+    name: "Besede"
+    description: "Imena in besede, ki naj jih prepozna, ločene z vejicami."
+  extra_info:
+    name: "Več o domu"
+    description: "Predloga Home Assistant. Njene vrstice se dodajo temu, kar vidi o domu."
+  scripts:
+    name: "Skripte kot orodja"
+    description: "Ena skripta v vsaki vrstici, na primer script.clean_rooms. Dodaj slow, če traja dolgo. Naštete skripte se zaženejo brez gumba, razen če kaj odprejo ali imajo oznako Ask first."
+  languages:
+    name: "Jeziki"
+    description: "Kaj se govori doma, kode z vejicami, na primer sl, en. Pomaga zvočniku."
+  speaker_token:
+    name: "Geslo zvočnika"
+    description: "Samo za zvočnik Voice PE: isto geslo kot v njegovi programski opremi. Prazno pomeni brez zvočnika."
+  ring_for:
+    name: "Časovniki, ki zvonijo"
+    description: "Kako se začnejo imena časovnikov, ki naj zvonijo na zvočniku, na primer timer.kitchen_."
+  pause_player:
+    name: "Premor med pogovorom"
+    description: "Televizor ali predvajalnik, ki se ustavi, dokler se kdo pogovarja z zvočnikom, na primer media_player.tv."
+  keep_recordings:
+    name: "Shrani posnetke"
+    description: "Koliko pogovorov prek zvočnika se shrani kot zvočne datoteke v mapo share. 0 ne shrani nobenega."
+  speaker_address:
+    name: "Naslov zvočnika"
+    description: "Namesto gesla: omrežni naslov zvočnika, na primer 10.0.0.20. V usmerjevalniku mu dodelite stalen naslov."
