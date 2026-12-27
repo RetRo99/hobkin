@@ -12,6 +12,10 @@ When Google or your key cannot be used, Hobkin is “half asleep”: your phone 
 
 The add-on you run sends the voice to Google's Gemini to get an answer, under your own Gemini key and [Google's terms](https://ai.google.dev/gemini-api/terms). The names and states of the devices you share with it, and facts you asked it to remember, go along so it can answer. The add-on saves no recordings of talks from this app; those facts stay on your Home Assistant. If you connect a different add-on, its own settings decide what it keeps.
 
+## On a watch
+
+The watch app works the same way: your voice goes straight from your watch to the add-on in your own Home Assistant. Leaving the app ends the conversation. Your home's address, its name, a pairing token and your settings stay on the watch until you remove the app. If you report an answer, the email opens on your phone.
+
 ## What stays on your phone
 
 Your home's address, its name, a pairing token, your settings and the orders still waiting for later. Captions disappear when the app closes. Removing the app deletes all of it.
