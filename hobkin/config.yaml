@@ -1,7 +1,7 @@
 name: Hobkin
-version: "1.2.5"
+version: "1.2.6"
 slug: hobkin
-description: Talk to your home from your phone, with a live Gemini voice.
+description: Talk to your home from your phone or a Voice PE speaker, with a live Gemini voice.
 arch:
   - amd64
   - aarch64
@@ -22,6 +22,7 @@ schema:
   web_search: bool
   daily_minutes: int(1,1440)
   model: str?
+  assistant_name: str?
   house_rules: str?
   vocabulary: str?
   extra_info: str?

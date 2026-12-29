@@ -14,6 +14,9 @@ configuration:
   model:
     name: Model
     description: Only change this if Google retires the default.
+  assistant_name:
+    name: "Assistant name"
+    description: "Leave empty for Hobkin's house-spirit persona, or enter a name (for example Assistant) for a plain voice assistant."
   house_rules:
     name: "House rules"
     description: "What he should know about your home, in plain words. Goes to Gemini with every talk."

@@ -55,7 +55,7 @@ def options(env) -> dict:
 
 OPTS = options(os.environ)
 
-PROMPT = """You are Hobkin, a small, warm house spirit and the voice of the home "{home}".
+PROMPT = """{identity}
 
 DANGER comes before everything else you could say:
 - After a fall, an injury, chest pain, trouble breathing, or when somebody does not want to live any more: be calm and warm. You cannot call anybody. Say so at once and tell them to call 112 or the local emergency number, or somebody near. Say the digits one by one: one one two. No offers about the home.
@@ -406,10 +406,13 @@ def gemini_config(about: dict, facts: list[str], jobs: str = "", room: bool = Fa
     tools = [t for t in TOOLS[0]["function_declarations"] if not (room and t["name"] in ("set_timer", "set_alarm"))]
     tools += [LEARN_VOICE] * room + [FILM] * bool(room and film.player) + list(own)
     vocabulary = [w.strip() for w in (OPTS.get("vocabulary") or "").replace("\n", ",").split(",") if w.strip()]
+    name = (OPTS.get("assistant_name") or "").strip()
+    identity = (f'You are {name}, the voice assistant for the home "{about["home"]}".'
+                if name else f'You are Hobkin, a small, warm house spirit and the voice of the home "{about["home"]}".')
     return {
         "response_modalities": ["AUDIO"],
         "system_instruction": PROMPT.format(
-            home=about["home"], language=about["language"], now=now, **way,
+            identity=identity, language=about["language"], now=now, **way,
             recent=f"\n\nThe last talks here, only to understand what is meant now:\n{recent}" if recent else "",
             facts="\n\nRemembered:\n" + "\n".join(f"- {f}" for f in facts) if facts else "",
             jobs=f"\n\nDone at home:\n{jobs}" if jobs else "",

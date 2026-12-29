@@ -14,6 +14,9 @@ configuration:
   model:
     name: "Model"
     description: "Spremeni samo, če Google ukine privzetega."
+  assistant_name:
+    name: "Ime pomočnika"
+    description: "Pusti prazno za Hobkinovo osebnost hišnega duha ali vpiši ime (na primer Pomočnik) za običajnega glasovnega pomočnika."
   house_rules:
     name: "Hišna pravila"
     description: "Kaj naj ve o vašem domu, s preprostimi besedami. Pošlje se Gemini ob vsakem pogovoru."

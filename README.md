@@ -2,7 +2,7 @@
 
 ![Hobkin](hobkin.png)
 
-The home side of the Hobkin Android app: talk to your home in a live, natural voice.
+The home side of Hobkin: talk to your home in a live, natural voice from the [Hobkin Android app](https://play.google.com/store/apps/details?id=si.retar.hobkin) or a [Home Assistant Voice PE speaker](hobkin/DOCS.md#a-speaker-in-the-room).
 
 To install it, open **Settings > Apps > App store** in Home Assistant, add this repository's address under **Repositories**, and install Hobkin. (Before Home Assistant 2026.2, apps were called add-ons.) Then follow [the guide](hobkin/DOCS.md). Home Assistant Container has no app store: use `compose.yaml` as [the guide](hobkin/DOCS.md#without-the-app-store-home-assistant-container) says.
 

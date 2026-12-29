@@ -503,6 +503,14 @@ async def test_home_and_gemini():
     cfg = types.LiveConnectConfig(**app.gemini_config(about, ["Tea at five {x}"]))
     assert "Cabin" in cfg.system_instruction and "Tea at five {x}" in cfg.system_instruction
     assert "Secret door" not in cfg.system_instruction  # not exposed to Assist
+    assert "You are Hobkin, a small, warm house spirit" in cfg.system_instruction
+    app.OPTS["assistant_name"] = "Atlas"
+    try:
+        plain = types.LiveConnectConfig(**app.gemini_config(about, []))
+        assert 'You are Atlas, the voice assistant for the home "Cabin".' in plain.system_instruction
+        assert "house spirit" not in plain.system_instruction
+    finally:
+        app.OPTS.pop("assistant_name", None)
 
     ns = pytypes.SimpleNamespace
     sent = []

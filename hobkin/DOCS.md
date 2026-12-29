@@ -63,7 +63,26 @@ The integration only lets in phones that are already paired, and passes on their
 
 ## A speaker in the room
 
-Hobkin can also talk through a Home Assistant Voice PE with the [voicepe-realtime firmware](https://github.com/TristanBrotherton/voicepe-realtime-firmware). Set a **speaker password** here and give the speaker the same one (`va_token`), with the address `ws://<your Home Assistant>:8765/speaker` (`va_url`). If the speaker's software has no password, fill in the **speaker address** instead. On the first start he downloads two models (about 500 MB): one tells voices apart, the other listens when Gemini hears nothing or cannot be reached.
+Hobkin can also talk through a Home Assistant Voice PE with the [voicepe-realtime firmware](https://github.com/TristanBrotherton/voicepe-realtime-firmware). Set a **speaker password** here and give the speaker the same one (`va_token`), with the address `ws://<your Home Assistant>:8765/speaker` (`va_url`). If the speaker's software has no password, fill in the **speaker address** instead. Leave **Assistant name** empty for Hobkin's house-spirit persona, or set a name for a plain assistant. On the first start he downloads two models (about 500 MB): one tells voices apart, the other listens when Gemini hears nothing or cannot be reached.
+
+```yaml
+substitutions:
+  name: home-assistant-voice-pe
+  friendly_name: Home Assistant Voice PE
+  api_key: !secret api_key
+  ota_password: !secret ota_password
+  wifi_ssid: "unused"
+  wifi_password: "unused"
+  va_url: "ws://<HA-IP>:8765/speaker"
+
+packages:
+  realtime: !include voicepe-realtime-firmware/home-assistant-voice.realtime.yaml
+
+# Keep the Wi-Fi credentials already provisioned over Bluetooth
+wifi:
+  ssid: !remove
+  password: !remove
+```
 
 **Timers:** when a timer is over the speaker says its name with Home Assistant's own voice (text-to-speech, for example Piper) and rings, louder than usual, in turns, until its button is pressed or it hears its wake word. The name is the text in `input_text.<timer>_label` if you have such a field, or else the timer's own name.
 
